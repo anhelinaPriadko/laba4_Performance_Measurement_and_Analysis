@@ -1,0 +1,530 @@
+
+fibonacci_O3:     file format elf64-x86-64
+
+
+Disassembly of section .init:
+
+0000000000001000 <_init>:
+    1000:	f3 0f 1e fa          	endbr64 
+    1004:	48 83 ec 08          	sub    $0x8,%rsp
+    1008:	48 8b 05 d9 2f 00 00 	mov    0x2fd9(%rip),%rax        # 3fe8 <__gmon_start__@Base>
+    100f:	48 85 c0             	test   %rax,%rax
+    1012:	74 02                	je     1016 <_init+0x16>
+    1014:	ff d0                	call   *%rax
+    1016:	48 83 c4 08          	add    $0x8,%rsp
+    101a:	c3                   	ret    
+
+Disassembly of section .plt:
+
+0000000000001020 <.plt>:
+    1020:	ff 35 42 2f 00 00    	push   0x2f42(%rip)        # 3f68 <_GLOBAL_OFFSET_TABLE_+0x8>
+    1026:	f2 ff 25 43 2f 00 00 	bnd jmp *0x2f43(%rip)        # 3f70 <_GLOBAL_OFFSET_TABLE_+0x10>
+    102d:	0f 1f 00             	nopl   (%rax)
+    1030:	f3 0f 1e fa          	endbr64 
+    1034:	68 00 00 00 00       	push   $0x0
+    1039:	f2 e9 e1 ff ff ff    	bnd jmp 1020 <_init+0x20>
+    103f:	90                   	nop
+    1040:	f3 0f 1e fa          	endbr64 
+    1044:	68 01 00 00 00       	push   $0x1
+    1049:	f2 e9 d1 ff ff ff    	bnd jmp 1020 <_init+0x20>
+    104f:	90                   	nop
+    1050:	f3 0f 1e fa          	endbr64 
+    1054:	68 02 00 00 00       	push   $0x2
+    1059:	f2 e9 c1 ff ff ff    	bnd jmp 1020 <_init+0x20>
+    105f:	90                   	nop
+    1060:	f3 0f 1e fa          	endbr64 
+    1064:	68 03 00 00 00       	push   $0x3
+    1069:	f2 e9 b1 ff ff ff    	bnd jmp 1020 <_init+0x20>
+    106f:	90                   	nop
+    1070:	f3 0f 1e fa          	endbr64 
+    1074:	68 04 00 00 00       	push   $0x4
+    1079:	f2 e9 a1 ff ff ff    	bnd jmp 1020 <_init+0x20>
+    107f:	90                   	nop
+    1080:	f3 0f 1e fa          	endbr64 
+    1084:	68 05 00 00 00       	push   $0x5
+    1089:	f2 e9 91 ff ff ff    	bnd jmp 1020 <_init+0x20>
+    108f:	90                   	nop
+    1090:	f3 0f 1e fa          	endbr64 
+    1094:	68 06 00 00 00       	push   $0x6
+    1099:	f2 e9 81 ff ff ff    	bnd jmp 1020 <_init+0x20>
+    109f:	90                   	nop
+    10a0:	f3 0f 1e fa          	endbr64 
+    10a4:	68 07 00 00 00       	push   $0x7
+    10a9:	f2 e9 71 ff ff ff    	bnd jmp 1020 <_init+0x20>
+    10af:	90                   	nop
+    10b0:	f3 0f 1e fa          	endbr64 
+    10b4:	68 08 00 00 00       	push   $0x8
+    10b9:	f2 e9 61 ff ff ff    	bnd jmp 1020 <_init+0x20>
+    10bf:	90                   	nop
+    10c0:	f3 0f 1e fa          	endbr64 
+    10c4:	68 09 00 00 00       	push   $0x9
+    10c9:	f2 e9 51 ff ff ff    	bnd jmp 1020 <_init+0x20>
+    10cf:	90                   	nop
+    10d0:	f3 0f 1e fa          	endbr64 
+    10d4:	68 0a 00 00 00       	push   $0xa
+    10d9:	f2 e9 41 ff ff ff    	bnd jmp 1020 <_init+0x20>
+    10df:	90                   	nop
+
+Disassembly of section .plt.got:
+
+00000000000010e0 <__cxa_finalize@plt>:
+    10e0:	f3 0f 1e fa          	endbr64 
+    10e4:	f2 ff 25 e5 2e 00 00 	bnd jmp *0x2ee5(%rip)        # 3fd0 <__cxa_finalize@GLIBC_2.2.5>
+    10eb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+Disassembly of section .plt.sec:
+
+00000000000010f0 <_ZNSo3putEc@plt>:
+    10f0:	f3 0f 1e fa          	endbr64 
+    10f4:	f2 ff 25 7d 2e 00 00 	bnd jmp *0x2e7d(%rip)        # 3f78 <_ZNSo3putEc@GLIBCXX_3.4>
+    10fb:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000001100 <_ZNSt6chrono3_V212system_clock3nowEv@plt>:
+    1100:	f3 0f 1e fa          	endbr64 
+    1104:	f2 ff 25 75 2e 00 00 	bnd jmp *0x2e75(%rip)        # 3f80 <_ZNSt6chrono3_V212system_clock3nowEv@GLIBCXX_3.4.19>
+    110b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000001110 <_ZNSo9_M_insertIxEERSoT_@plt>:
+    1110:	f3 0f 1e fa          	endbr64 
+    1114:	f2 ff 25 6d 2e 00 00 	bnd jmp *0x2e6d(%rip)        # 3f88 <_ZNSo9_M_insertIxEERSoT_@GLIBCXX_3.4.9>
+    111b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000001120 <_ZNSo5flushEv@plt>:
+    1120:	f3 0f 1e fa          	endbr64 
+    1124:	f2 ff 25 65 2e 00 00 	bnd jmp *0x2e65(%rip)        # 3f90 <_ZNSo5flushEv@GLIBCXX_3.4>
+    112b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000001130 <__cxa_atexit@plt>:
+    1130:	f3 0f 1e fa          	endbr64 
+    1134:	f2 ff 25 5d 2e 00 00 	bnd jmp *0x2e5d(%rip)        # 3f98 <__cxa_atexit@GLIBC_2.2.5>
+    113b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000001140 <_ZNSo9_M_insertIlEERSoT_@plt>:
+    1140:	f3 0f 1e fa          	endbr64 
+    1144:	f2 ff 25 55 2e 00 00 	bnd jmp *0x2e55(%rip)        # 3fa0 <_ZNSo9_M_insertIlEERSoT_@GLIBCXX_3.4.9>
+    114b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000001150 <_ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l@plt>:
+    1150:	f3 0f 1e fa          	endbr64 
+    1154:	f2 ff 25 4d 2e 00 00 	bnd jmp *0x2e4d(%rip)        # 3fa8 <_ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l@GLIBCXX_3.4.9>
+    115b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000001160 <_ZNKSt5ctypeIcE13_M_widen_initEv@plt>:
+    1160:	f3 0f 1e fa          	endbr64 
+    1164:	f2 ff 25 45 2e 00 00 	bnd jmp *0x2e45(%rip)        # 3fb0 <_ZNKSt5ctypeIcE13_M_widen_initEv@GLIBCXX_3.4.11>
+    116b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000001170 <_ZSt16__throw_bad_castv@plt>:
+    1170:	f3 0f 1e fa          	endbr64 
+    1174:	f2 ff 25 3d 2e 00 00 	bnd jmp *0x2e3d(%rip)        # 3fb8 <_ZSt16__throw_bad_castv@GLIBCXX_3.4>
+    117b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000001180 <_ZNSt8ios_base4InitC1Ev@plt>:
+    1180:	f3 0f 1e fa          	endbr64 
+    1184:	f2 ff 25 35 2e 00 00 	bnd jmp *0x2e35(%rip)        # 3fc0 <_ZNSt8ios_base4InitC1Ev@GLIBCXX_3.4>
+    118b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000001190 <_ZNSolsEi@plt>:
+    1190:	f3 0f 1e fa          	endbr64 
+    1194:	f2 ff 25 2d 2e 00 00 	bnd jmp *0x2e2d(%rip)        # 3fc8 <_ZNSolsEi@GLIBCXX_3.4>
+    119b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+Disassembly of section .text:
+
+00000000000011a0 <main>:
+    11a0:	f3 0f 1e fa          	endbr64 
+    11a4:	41 57                	push   %r15
+    11a6:	ba 22 00 00 00       	mov    $0x22,%edx
+    11ab:	48 8d 35 56 0e 00 00 	lea    0xe56(%rip),%rsi        # 2008 <_IO_stdin_used+0x8>
+    11b2:	41 56                	push   %r14
+    11b4:	4c 8d 35 85 2e 00 00 	lea    0x2e85(%rip),%r14        # 4040 <_ZSt4cout@GLIBCXX_3.4>
+    11bb:	41 55                	push   %r13
+    11bd:	4c 89 f7             	mov    %r14,%rdi
+    11c0:	45 31 ed             	xor    %r13d,%r13d
+    11c3:	41 54                	push   %r12
+    11c5:	41 bc 29 00 00 00    	mov    $0x29,%r12d
+    11cb:	55                   	push   %rbp
+    11cc:	53                   	push   %rbx
+    11cd:	44 89 e3             	mov    %r12d,%ebx
+    11d0:	48 83 ec 08          	sub    $0x8,%rsp
+    11d4:	e8 77 ff ff ff       	call   1150 <_ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l@plt>
+    11d9:	be 2a 00 00 00       	mov    $0x2a,%esi
+    11de:	4c 89 f7             	mov    %r14,%rdi
+    11e1:	e8 aa ff ff ff       	call   1190 <_ZNSolsEi@plt>
+    11e6:	ba 04 00 00 00       	mov    $0x4,%edx
+    11eb:	48 8d 35 39 0e 00 00 	lea    0xe39(%rip),%rsi        # 202b <_IO_stdin_used+0x2b>
+    11f2:	48 89 c5             	mov    %rax,%rbp
+    11f5:	48 89 c7             	mov    %rax,%rdi
+    11f8:	e8 53 ff ff ff       	call   1150 <_ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l@plt>
+    11fd:	48 89 ef             	mov    %rbp,%rdi
+    1200:	e8 1b 02 00 00       	call   1420 <_ZSt4endlIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_.isra.0>
+    1205:	e8 f6 fe ff ff       	call   1100 <_ZNSt6chrono3_V212system_clock3nowEv@plt>
+    120a:	49 89 c7             	mov    %rax,%r15
+    120d:	41 83 fc 01          	cmp    $0x1,%r12d
+    1211:	74 27                	je     123a <main+0x9a>
+    1213:	31 ed                	xor    %ebp,%ebp
+    1215:	8d 7b ff             	lea    -0x1(%rbx),%edi
+    1218:	83 eb 02             	sub    $0x2,%ebx
+    121b:	e8 70 02 00 00       	call   1490 <_Z9fibonaccii>
+    1220:	48 01 c5             	add    %rax,%rbp
+    1223:	83 fb 01             	cmp    $0x1,%ebx
+    1226:	7f ed                	jg     1215 <main+0x75>
+    1228:	41 83 ec 02          	sub    $0x2,%r12d
+    122c:	4d 8d 6c 2d 01       	lea    0x1(%r13,%rbp,1),%r13
+    1231:	44 89 e3             	mov    %r12d,%ebx
+    1234:	41 83 fc 01          	cmp    $0x1,%r12d
+    1238:	75 d9                	jne    1213 <main+0x73>
+    123a:	e8 c1 fe ff ff       	call   1100 <_ZNSt6chrono3_V212system_clock3nowEv@plt>
+    123f:	4c 89 f7             	mov    %r14,%rdi
+    1242:	48 8d 35 e7 0d 00 00 	lea    0xde7(%rip),%rsi        # 2030 <_IO_stdin_used+0x30>
+    1249:	48 ba db 34 b6 d7 82 	movabs $0x431bde82d7b634db,%rdx
+    1250:	de 1b 43 
+    1253:	4c 29 f8             	sub    %r15,%rax
+    1256:	49 83 c5 01          	add    $0x1,%r13
+    125a:	48 89 c1             	mov    %rax,%rcx
+    125d:	48 f7 ea             	imul   %rdx
+    1260:	48 c1 f9 3f          	sar    $0x3f,%rcx
+    1264:	48 c1 fa 12          	sar    $0x12,%rdx
+    1268:	48 29 ca             	sub    %rcx,%rdx
+    126b:	48 89 d5             	mov    %rdx,%rbp
+    126e:	ba 0a 00 00 00       	mov    $0xa,%edx
+    1273:	e8 d8 fe ff ff       	call   1150 <_ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l@plt>
+    1278:	4c 89 f7             	mov    %r14,%rdi
+    127b:	be 2a 00 00 00       	mov    $0x2a,%esi
+    1280:	e8 0b ff ff ff       	call   1190 <_ZNSolsEi@plt>
+    1285:	ba 04 00 00 00       	mov    $0x4,%edx
+    128a:	48 8d 35 aa 0d 00 00 	lea    0xdaa(%rip),%rsi        # 203b <_IO_stdin_used+0x3b>
+    1291:	49 89 c4             	mov    %rax,%r12
+    1294:	48 89 c7             	mov    %rax,%rdi
+    1297:	e8 b4 fe ff ff       	call   1150 <_ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l@plt>
+    129c:	4c 89 ee             	mov    %r13,%rsi
+    129f:	4c 89 e7             	mov    %r12,%rdi
+    12a2:	e8 69 fe ff ff       	call   1110 <_ZNSo9_M_insertIxEERSoT_@plt>
+    12a7:	48 89 c7             	mov    %rax,%rdi
+    12aa:	e8 71 01 00 00       	call   1420 <_ZSt4endlIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_.isra.0>
+    12af:	ba 0c 00 00 00       	mov    $0xc,%edx
+    12b4:	4c 89 f7             	mov    %r14,%rdi
+    12b7:	48 8d 35 82 0d 00 00 	lea    0xd82(%rip),%rsi        # 2040 <_IO_stdin_used+0x40>
+    12be:	e8 8d fe ff ff       	call   1150 <_ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l@plt>
+    12c3:	48 89 ee             	mov    %rbp,%rsi
+    12c6:	4c 89 f7             	mov    %r14,%rdi
+    12c9:	e8 72 fe ff ff       	call   1140 <_ZNSo9_M_insertIlEERSoT_@plt>
+    12ce:	ba 0e 00 00 00       	mov    $0xe,%edx
+    12d3:	48 8d 35 73 0d 00 00 	lea    0xd73(%rip),%rsi        # 204d <_IO_stdin_used+0x4d>
+    12da:	48 89 c5             	mov    %rax,%rbp
+    12dd:	48 89 c7             	mov    %rax,%rdi
+    12e0:	e8 6b fe ff ff       	call   1150 <_ZSt16__ostream_insertIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_PKS3_l@plt>
+    12e5:	48 89 ef             	mov    %rbp,%rdi
+    12e8:	e8 33 01 00 00       	call   1420 <_ZSt4endlIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_.isra.0>
+    12ed:	48 83 c4 08          	add    $0x8,%rsp
+    12f1:	31 c0                	xor    %eax,%eax
+    12f3:	5b                   	pop    %rbx
+    12f4:	5d                   	pop    %rbp
+    12f5:	41 5c                	pop    %r12
+    12f7:	41 5d                	pop    %r13
+    12f9:	41 5e                	pop    %r14
+    12fb:	41 5f                	pop    %r15
+    12fd:	c3                   	ret    
+    12fe:	66 90                	xchg   %ax,%ax
+
+0000000000001300 <_GLOBAL__sub_I__Z9fibonaccii>:
+    1300:	f3 0f 1e fa          	endbr64 
+    1304:	55                   	push   %rbp
+    1305:	48 8d 2d 45 2e 00 00 	lea    0x2e45(%rip),%rbp        # 4151 <_ZStL8__ioinit>
+    130c:	48 89 ef             	mov    %rbp,%rdi
+    130f:	e8 6c fe ff ff       	call   1180 <_ZNSt8ios_base4InitC1Ev@plt>
+    1314:	48 8b 3d dd 2c 00 00 	mov    0x2cdd(%rip),%rdi        # 3ff8 <_ZNSt8ios_base4InitD1Ev@GLIBCXX_3.4>
+    131b:	48 89 ee             	mov    %rbp,%rsi
+    131e:	5d                   	pop    %rbp
+    131f:	48 8d 15 e2 2c 00 00 	lea    0x2ce2(%rip),%rdx        # 4008 <__dso_handle>
+    1326:	e9 05 fe ff ff       	jmp    1130 <__cxa_atexit@plt>
+    132b:	0f 1f 44 00 00       	nopl   0x0(%rax,%rax,1)
+
+0000000000001330 <_start>:
+    1330:	f3 0f 1e fa          	endbr64 
+    1334:	31 ed                	xor    %ebp,%ebp
+    1336:	49 89 d1             	mov    %rdx,%r9
+    1339:	5e                   	pop    %rsi
+    133a:	48 89 e2             	mov    %rsp,%rdx
+    133d:	48 83 e4 f0          	and    $0xfffffffffffffff0,%rsp
+    1341:	50                   	push   %rax
+    1342:	54                   	push   %rsp
+    1343:	45 31 c0             	xor    %r8d,%r8d
+    1346:	31 c9                	xor    %ecx,%ecx
+    1348:	48 8d 3d 51 fe ff ff 	lea    -0x1af(%rip),%rdi        # 11a0 <main>
+    134f:	ff 15 83 2c 00 00    	call   *0x2c83(%rip)        # 3fd8 <__libc_start_main@GLIBC_2.34>
+    1355:	f4                   	hlt    
+    1356:	66 2e 0f 1f 84 00 00 	cs nopw 0x0(%rax,%rax,1)
+    135d:	00 00 00 
+
+0000000000001360 <deregister_tm_clones>:
+    1360:	48 8d 3d a9 2c 00 00 	lea    0x2ca9(%rip),%rdi        # 4010 <__TMC_END__>
+    1367:	48 8d 05 a2 2c 00 00 	lea    0x2ca2(%rip),%rax        # 4010 <__TMC_END__>
+    136e:	48 39 f8             	cmp    %rdi,%rax
+    1371:	74 15                	je     1388 <deregister_tm_clones+0x28>
+    1373:	48 8b 05 66 2c 00 00 	mov    0x2c66(%rip),%rax        # 3fe0 <_ITM_deregisterTMCloneTable@Base>
+    137a:	48 85 c0             	test   %rax,%rax
+    137d:	74 09                	je     1388 <deregister_tm_clones+0x28>
+    137f:	ff e0                	jmp    *%rax
+    1381:	0f 1f 80 00 00 00 00 	nopl   0x0(%rax)
+    1388:	c3                   	ret    
+    1389:	0f 1f 80 00 00 00 00 	nopl   0x0(%rax)
+
+0000000000001390 <register_tm_clones>:
+    1390:	48 8d 3d 79 2c 00 00 	lea    0x2c79(%rip),%rdi        # 4010 <__TMC_END__>
+    1397:	48 8d 35 72 2c 00 00 	lea    0x2c72(%rip),%rsi        # 4010 <__TMC_END__>
+    139e:	48 29 fe             	sub    %rdi,%rsi
+    13a1:	48 89 f0             	mov    %rsi,%rax
+    13a4:	48 c1 ee 3f          	shr    $0x3f,%rsi
+    13a8:	48 c1 f8 03          	sar    $0x3,%rax
+    13ac:	48 01 c6             	add    %rax,%rsi
+    13af:	48 d1 fe             	sar    %rsi
+    13b2:	74 14                	je     13c8 <register_tm_clones+0x38>
+    13b4:	48 8b 05 35 2c 00 00 	mov    0x2c35(%rip),%rax        # 3ff0 <_ITM_registerTMCloneTable@Base>
+    13bb:	48 85 c0             	test   %rax,%rax
+    13be:	74 08                	je     13c8 <register_tm_clones+0x38>
+    13c0:	ff e0                	jmp    *%rax
+    13c2:	66 0f 1f 44 00 00    	nopw   0x0(%rax,%rax,1)
+    13c8:	c3                   	ret    
+    13c9:	0f 1f 80 00 00 00 00 	nopl   0x0(%rax)
+
+00000000000013d0 <__do_global_dtors_aux>:
+    13d0:	f3 0f 1e fa          	endbr64 
+    13d4:	80 3d 75 2d 00 00 00 	cmpb   $0x0,0x2d75(%rip)        # 4150 <completed.0>
+    13db:	75 2b                	jne    1408 <__do_global_dtors_aux+0x38>
+    13dd:	55                   	push   %rbp
+    13de:	48 83 3d ea 2b 00 00 	cmpq   $0x0,0x2bea(%rip)        # 3fd0 <__cxa_finalize@GLIBC_2.2.5>
+    13e5:	00 
+    13e6:	48 89 e5             	mov    %rsp,%rbp
+    13e9:	74 0c                	je     13f7 <__do_global_dtors_aux+0x27>
+    13eb:	48 8b 3d 16 2c 00 00 	mov    0x2c16(%rip),%rdi        # 4008 <__dso_handle>
+    13f2:	e8 e9 fc ff ff       	call   10e0 <__cxa_finalize@plt>
+    13f7:	e8 64 ff ff ff       	call   1360 <deregister_tm_clones>
+    13fc:	c6 05 4d 2d 00 00 01 	movb   $0x1,0x2d4d(%rip)        # 4150 <completed.0>
+    1403:	5d                   	pop    %rbp
+    1404:	c3                   	ret    
+    1405:	0f 1f 00             	nopl   (%rax)
+    1408:	c3                   	ret    
+    1409:	0f 1f 80 00 00 00 00 	nopl   0x0(%rax)
+
+0000000000001410 <frame_dummy>:
+    1410:	f3 0f 1e fa          	endbr64 
+    1414:	e9 77 ff ff ff       	jmp    1390 <register_tm_clones>
+    1419:	0f 1f 80 00 00 00 00 	nopl   0x0(%rax)
+
+0000000000001420 <_ZSt4endlIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_.isra.0>:
+    1420:	41 54                	push   %r12
+    1422:	55                   	push   %rbp
+    1423:	48 83 ec 08          	sub    $0x8,%rsp
+    1427:	48 8b 07             	mov    (%rdi),%rax
+    142a:	48 8b 40 e8          	mov    -0x18(%rax),%rax
+    142e:	4c 8b a4 07 f0 00 00 	mov    0xf0(%rdi,%rax,1),%r12
+    1435:	00 
+    1436:	4d 85 e4             	test   %r12,%r12
+    1439:	74 44                	je     147f <_ZSt4endlIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_.isra.0+0x5f>
+    143b:	41 80 7c 24 38 00    	cmpb   $0x0,0x38(%r12)
+    1441:	48 89 fd             	mov    %rdi,%rbp
+    1444:	74 1d                	je     1463 <_ZSt4endlIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_.isra.0+0x43>
+    1446:	41 0f be 74 24 43    	movsbl 0x43(%r12),%esi
+    144c:	48 89 ef             	mov    %rbp,%rdi
+    144f:	e8 9c fc ff ff       	call   10f0 <_ZNSo3putEc@plt>
+    1454:	48 83 c4 08          	add    $0x8,%rsp
+    1458:	5d                   	pop    %rbp
+    1459:	48 89 c7             	mov    %rax,%rdi
+    145c:	41 5c                	pop    %r12
+    145e:	e9 bd fc ff ff       	jmp    1120 <_ZNSo5flushEv@plt>
+    1463:	4c 89 e7             	mov    %r12,%rdi
+    1466:	e8 f5 fc ff ff       	call   1160 <_ZNKSt5ctypeIcE13_M_widen_initEv@plt>
+    146b:	49 8b 04 24          	mov    (%r12),%rax
+    146f:	be 0a 00 00 00       	mov    $0xa,%esi
+    1474:	4c 89 e7             	mov    %r12,%rdi
+    1477:	ff 50 30             	call   *0x30(%rax)
+    147a:	0f be f0             	movsbl %al,%esi
+    147d:	eb cd                	jmp    144c <_ZSt4endlIcSt11char_traitsIcEERSt13basic_ostreamIT_T0_ES6_.isra.0+0x2c>
+    147f:	e8 ec fc ff ff       	call   1170 <_ZSt16__throw_bad_castv@plt>
+    1484:	66 66 2e 0f 1f 84 00 	data16 cs nopw 0x0(%rax,%rax,1)
+    148b:	00 00 00 00 
+    148f:	90                   	nop
+
+0000000000001490 <_Z9fibonaccii>:
+    1490:	f3 0f 1e fa          	endbr64 
+    1494:	41 57                	push   %r15
+    1496:	41 56                	push   %r14
+    1498:	41 55                	push   %r13
+    149a:	41 54                	push   %r12
+    149c:	55                   	push   %rbp
+    149d:	53                   	push   %rbx
+    149e:	48 83 ec 68          	sub    $0x68,%rsp
+    14a2:	89 7c 24 30          	mov    %edi,0x30(%rsp)
+    14a6:	89 7c 24 08          	mov    %edi,0x8(%rsp)
+    14aa:	48 c7 44 24 10 00 00 	movq   $0x0,0x10(%rsp)
+    14b1:	00 00 
+    14b3:	83 ff 01             	cmp    $0x1,%edi
+    14b6:	0f 8e 12 02 00 00    	jle    16ce <_Z9fibonaccii+0x23e>
+    14bc:	48 c7 44 24 18 00 00 	movq   $0x0,0x18(%rsp)
+    14c3:	00 00 
+    14c5:	8b 44 24 08          	mov    0x8(%rsp),%eax
+    14c9:	83 e8 01             	sub    $0x1,%eax
+    14cc:	89 44 24 0c          	mov    %eax,0xc(%rsp)
+    14d0:	83 f8 01             	cmp    $0x1,%eax
+    14d3:	0f 84 d2 01 00 00    	je     16ab <_Z9fibonaccii+0x21b>
+    14d9:	48 c7 44 24 20 00 00 	movq   $0x0,0x20(%rsp)
+    14e0:	00 00 
+    14e2:	8b 44 24 0c          	mov    0xc(%rsp),%eax
+    14e6:	83 e8 01             	sub    $0x1,%eax
+    14e9:	41 89 c3             	mov    %eax,%r11d
+    14ec:	83 f8 01             	cmp    $0x1,%eax
+    14ef:	0f 84 21 02 00 00    	je     1716 <_Z9fibonaccii+0x286>
+    14f5:	48 c7 44 24 28 00 00 	movq   $0x0,0x28(%rsp)
+    14fc:	00 00 
+    14fe:	41 8d 43 ff          	lea    -0x1(%r11),%eax
+    1502:	83 f8 01             	cmp    $0x1,%eax
+    1505:	0f 84 54 01 00 00    	je     165f <_Z9fibonaccii+0x1cf>
+    150b:	44 89 5c 24 34       	mov    %r11d,0x34(%rsp)
+    1510:	41 89 c3             	mov    %eax,%r11d
+    1513:	31 d2                	xor    %edx,%edx
+    1515:	45 8d 6b ff          	lea    -0x1(%r11),%r13d
+    1519:	49 89 d7             	mov    %rdx,%r15
+    151c:	41 83 fd 01          	cmp    $0x1,%r13d
+    1520:	0f 84 e6 01 00 00    	je     170c <_Z9fibonaccii+0x27c>
+    1526:	41 8d 5d ff          	lea    -0x1(%r13),%ebx
+    152a:	45 31 f6             	xor    %r14d,%r14d
+    152d:	83 fb 01             	cmp    $0x1,%ebx
+    1530:	0f 84 cc 01 00 00    	je     1702 <_Z9fibonaccii+0x272>
+    1536:	83 fb 02             	cmp    $0x2,%ebx
+    1539:	0f 84 a8 01 00 00    	je     16e7 <_Z9fibonaccii+0x257>
+    153f:	44 8d 63 fd          	lea    -0x3(%rbx),%r12d
+    1543:	8d 4b fa             	lea    -0x6(%rbx),%ecx
+    1546:	31 d2                	xor    %edx,%edx
+    1548:	44 89 e0             	mov    %r12d,%eax
+    154b:	8d 73 fc             	lea    -0x4(%rbx),%esi
+    154e:	83 e0 fe             	and    $0xfffffffe,%eax
+    1551:	29 c1                	sub    %eax,%ecx
+    1553:	8d 6e 02             	lea    0x2(%rsi),%ebp
+    1556:	45 31 c0             	xor    %r8d,%r8d
+    1559:	83 fe ff             	cmp    $0xffffffff,%esi
+    155c:	0f 84 84 00 00 00    	je     15e6 <_Z9fibonaccii+0x156>
+    1562:	44 8d 55 ff          	lea    -0x1(%rbp),%r10d
+    1566:	45 31 c9             	xor    %r9d,%r9d
+    1569:	41 83 fa 01          	cmp    $0x1,%r10d
+    156d:	0f 84 85 01 00 00    	je     16f8 <_Z9fibonaccii+0x268>
+    1573:	41 8d 7a ff          	lea    -0x1(%r10),%edi
+    1577:	89 74 24 5c          	mov    %esi,0x5c(%rsp)
+    157b:	89 4c 24 58          	mov    %ecx,0x58(%rsp)
+    157f:	4c 89 4c 24 50       	mov    %r9,0x50(%rsp)
+    1584:	4c 89 44 24 48       	mov    %r8,0x48(%rsp)
+    1589:	48 89 54 24 40       	mov    %rdx,0x40(%rsp)
+    158e:	44 89 5c 24 3c       	mov    %r11d,0x3c(%rsp)
+    1593:	44 89 54 24 38       	mov    %r10d,0x38(%rsp)
+    1598:	e8 f3 fe ff ff       	call   1490 <_Z9fibonaccii>
+    159d:	44 8b 54 24 38       	mov    0x38(%rsp),%r10d
+    15a2:	4c 8b 4c 24 50       	mov    0x50(%rsp),%r9
+    15a7:	44 8b 5c 24 3c       	mov    0x3c(%rsp),%r11d
+    15ac:	48 8b 54 24 40       	mov    0x40(%rsp),%rdx
+    15b1:	41 83 ea 02          	sub    $0x2,%r10d
+    15b5:	49 01 c1             	add    %rax,%r9
+    15b8:	4c 8b 44 24 48       	mov    0x48(%rsp),%r8
+    15bd:	8b 4c 24 58          	mov    0x58(%rsp),%ecx
+    15c1:	41 83 fa 01          	cmp    $0x1,%r10d
+    15c5:	8b 74 24 5c          	mov    0x5c(%rsp),%esi
+    15c9:	7f a8                	jg     1573 <_Z9fibonaccii+0xe3>
+    15cb:	8d 45 fd             	lea    -0x3(%rbp),%eax
+    15ce:	83 e0 01             	and    $0x1,%eax
+    15d1:	48 98                	cltq   
+    15d3:	83 ed 02             	sub    $0x2,%ebp
+    15d6:	4c 01 c8             	add    %r9,%rax
+    15d9:	49 01 c0             	add    %rax,%r8
+    15dc:	83 fd 01             	cmp    $0x1,%ebp
+    15df:	7f 81                	jg     1562 <_Z9fibonaccii+0xd2>
+    15e1:	89 f5                	mov    %esi,%ebp
+    15e3:	83 e5 01             	and    $0x1,%ebp
+    15e6:	48 63 c5             	movslq %ebp,%rax
+    15e9:	83 ee 02             	sub    $0x2,%esi
+    15ec:	4c 01 c0             	add    %r8,%rax
+    15ef:	48 01 c2             	add    %rax,%rdx
+    15f2:	39 f1                	cmp    %esi,%ecx
+    15f4:	0f 85 59 ff ff ff    	jne    1553 <_Z9fibonaccii+0xc3>
+    15fa:	41 83 e4 01          	and    $0x1,%r12d
+    15fe:	4d 63 e4             	movslq %r12d,%r12
+    1601:	83 eb 02             	sub    $0x2,%ebx
+    1604:	49 8d 04 14          	lea    (%r12,%rdx,1),%rax
+    1608:	49 01 c6             	add    %rax,%r14
+    160b:	83 fb 01             	cmp    $0x1,%ebx
+    160e:	0f 8f 22 ff ff ff    	jg     1536 <_Z9fibonaccii+0xa6>
+    1614:	41 8d 45 fd          	lea    -0x3(%r13),%eax
+    1618:	83 e0 01             	and    $0x1,%eax
+    161b:	48 98                	cltq   
+    161d:	41 83 ed 02          	sub    $0x2,%r13d
+    1621:	4c 01 f0             	add    %r14,%rax
+    1624:	49 01 c7             	add    %rax,%r15
+    1627:	41 83 fd 01          	cmp    $0x1,%r13d
+    162b:	0f 8f f5 fe ff ff    	jg     1526 <_Z9fibonaccii+0x96>
+    1631:	41 8d 43 fd          	lea    -0x3(%r11),%eax
+    1635:	4c 89 fa             	mov    %r15,%rdx
+    1638:	83 e0 01             	and    $0x1,%eax
+    163b:	48 98                	cltq   
+    163d:	41 83 eb 02          	sub    $0x2,%r11d
+    1641:	48 01 d0             	add    %rdx,%rax
+    1644:	48 01 44 24 28       	add    %rax,0x28(%rsp)
+    1649:	41 83 fb 01          	cmp    $0x1,%r11d
+    164d:	0f 8f c0 fe ff ff    	jg     1513 <_Z9fibonaccii+0x83>
+    1653:	44 8b 5c 24 34       	mov    0x34(%rsp),%r11d
+    1658:	41 8d 43 fd          	lea    -0x3(%r11),%eax
+    165c:	83 e0 01             	and    $0x1,%eax
+    165f:	41 83 eb 02          	sub    $0x2,%r11d
+    1663:	48 98                	cltq   
+    1665:	48 03 44 24 28       	add    0x28(%rsp),%rax
+    166a:	48 01 44 24 20       	add    %rax,0x20(%rsp)
+    166f:	41 83 fb 01          	cmp    $0x1,%r11d
+    1673:	0f 8f 7c fe ff ff    	jg     14f5 <_Z9fibonaccii+0x65>
+    1679:	8b 44 24 0c          	mov    0xc(%rsp),%eax
+    167d:	83 e8 03             	sub    $0x3,%eax
+    1680:	83 e0 01             	and    $0x1,%eax
+    1683:	83 6c 24 0c 02       	subl   $0x2,0xc(%rsp)
+    1688:	8b 7c 24 0c          	mov    0xc(%rsp),%edi
+    168c:	48 98                	cltq   
+    168e:	48 03 44 24 20       	add    0x20(%rsp),%rax
+    1693:	48 01 44 24 18       	add    %rax,0x18(%rsp)
+    1698:	83 ff 01             	cmp    $0x1,%edi
+    169b:	0f 8f 38 fe ff ff    	jg     14d9 <_Z9fibonaccii+0x49>
+    16a1:	8b 44 24 08          	mov    0x8(%rsp),%eax
+    16a5:	83 e8 03             	sub    $0x3,%eax
+    16a8:	83 e0 01             	and    $0x1,%eax
+    16ab:	83 6c 24 08 02       	subl   $0x2,0x8(%rsp)
+    16b0:	8b 7c 24 08          	mov    0x8(%rsp),%edi
+    16b4:	48 98                	cltq   
+    16b6:	48 03 44 24 18       	add    0x18(%rsp),%rax
+    16bb:	48 01 44 24 10       	add    %rax,0x10(%rsp)
+    16c0:	83 ff 01             	cmp    $0x1,%edi
+    16c3:	0f 8f f3 fd ff ff    	jg     14bc <_Z9fibonaccii+0x2c>
+    16c9:	83 64 24 30 01       	andl   $0x1,0x30(%rsp)
+    16ce:	48 63 44 24 30       	movslq 0x30(%rsp),%rax
+    16d3:	48 03 44 24 10       	add    0x10(%rsp),%rax
+    16d8:	48 83 c4 68          	add    $0x68,%rsp
+    16dc:	5b                   	pop    %rbx
+    16dd:	5d                   	pop    %rbp
+    16de:	41 5c                	pop    %r12
+    16e0:	41 5d                	pop    %r13
+    16e2:	41 5e                	pop    %r14
+    16e4:	41 5f                	pop    %r15
+    16e6:	c3                   	ret    
+    16e7:	31 d2                	xor    %edx,%edx
+    16e9:	41 bc 01 00 00 00    	mov    $0x1,%r12d
+    16ef:	e9 0a ff ff ff       	jmp    15fe <_Z9fibonaccii+0x16e>
+    16f4:	0f 1f 40 00          	nopl   0x0(%rax)
+    16f8:	b8 01 00 00 00       	mov    $0x1,%eax
+    16fd:	e9 cf fe ff ff       	jmp    15d1 <_Z9fibonaccii+0x141>
+    1702:	b8 01 00 00 00       	mov    $0x1,%eax
+    1707:	e9 0f ff ff ff       	jmp    161b <_Z9fibonaccii+0x18b>
+    170c:	b8 01 00 00 00       	mov    $0x1,%eax
+    1711:	e9 25 ff ff ff       	jmp    163b <_Z9fibonaccii+0x1ab>
+    1716:	b8 01 00 00 00       	mov    $0x1,%eax
+    171b:	e9 63 ff ff ff       	jmp    1683 <_Z9fibonaccii+0x1f3>
+
+Disassembly of section .fini:
+
+0000000000001720 <_fini>:
+    1720:	f3 0f 1e fa          	endbr64 
+    1724:	48 83 ec 08          	sub    $0x8,%rsp
+    1728:	48 83 c4 08          	add    $0x8,%rsp
+    172c:	c3                   	ret    
